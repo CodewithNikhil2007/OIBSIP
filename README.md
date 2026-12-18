@@ -104,8 +104,8 @@ I would like to thank **Oasis Infobyte** for providing me with this internship o
 
 ## 📬 Connect With Me
 
-- **GitHub:** [Add Your GitHub Profile Link]
-- **LinkedIn:** [Add Your LinkedIn Profile Link]
+- **GitHub:** https://github.com/CodewithNikhil2007
+- **LinkedIn:** (https://www.linkedin.com/in/nikhil-singh2007/)
 
 ---
 
